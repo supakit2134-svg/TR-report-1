@@ -1,0 +1,6 @@
+{
+  "name": "Transformer Inspection System",
+  "description": "ระบบรายงานผลการตรวจสอบหม้อแปลงไฟฟ้า บันทึกข้อมูลลง Google Sheets และอัปโหลดรูปภาพไปยัง Google Drive",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
